@@ -1,5 +1,14 @@
 # Change log
 
+## [[1.3.6]](https://github.com/lightspeedwp/lsx-team/releases/tag/1.3.6) - 2026-12-16
+
+### Security
+- Updated `minimatch` to 11.0.8 (GHSA-c859-jr93-m5j4).
+- Updated `composer/installers` to 2.4.0 (GHSA-cq4x-wmwc-7frq).
+
+### Updated
+- GitHub Actions workflows: updated `actions/checkout`, pinned third-party actions to commit SHAs, and replaced the deprecated cancel-workflow action with native workflow concurrency.
+
 ## [[1.3.5]](https://github.com/lightspeeddevelopment/lsx-sharing/releases/tag/1.3.5) - 2023-08-18
 
 ### Security
