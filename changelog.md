@@ -3,7 +3,7 @@
 ## [[1.3.6]](https://github.com/lightspeedwp/lsx-team/releases/tag/1.3.6) - 2026-12-16
 
 ### Security
-- Updated `minimatch` to 11.0.8 (GHSA-c859-jr93-m5j4).
+- Updated `minimatch` to ^11.0.8 (resolves 11.0.13) (GHSA-c859-jr93-m5j4).
 - Updated `composer/installers` to 2.4.0 (GHSA-cq4x-wmwc-7frq).
 
 ### Updated
